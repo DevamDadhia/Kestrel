@@ -1,0 +1,43 @@
+
+Job Title: AI Engineer Intern
+
+Company: Example AI Technologies
+
+Role Overview:
+We are looking for an AI Engineer Intern interested in
+building intelligent applications using machine learning,
+deep learning, and large language models.
+
+Required Skills:
+- Python programming
+- Machine Learning fundamentals
+- Deep Learning fundamentals
+- NLP and Transformers
+- LangChain or similar frameworks
+- Retrieval-Augmented Generation (RAG)
+- Vector databases such as ChromaDB or FAISS
+- REST API development
+- Git and GitHub
+
+Preferred Skills:
+- LangGraph and AI Agents
+- FastAPI
+- PyTorch
+- Docker
+- LLM evaluation
+- Prompt engineering
+
+Responsibilities:
+- Develop and experiment with AI/ML models.
+- Build LLM-powered applications.
+- Implement RAG pipelines.
+- Work with vector databases.
+- Develop and integrate REST APIs.
+- Collaborate with the engineering team.
+
+Eligibility:
+- Pursuing a Bachelor's degree in Computer Science
+  or a related field.
+- Strong programming and problem-solving skills.
+
+Experience: Freshers and students are welcome.
